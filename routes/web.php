@@ -8,3 +8,4 @@ Route::post('/store', [FormRecordController::class, 'store'])->name('form.store'
 Route::get('/edit/{id}', [FormRecordController::class, 'edit'])->name('form.edit');
 Route::put('/update/{id}', [FormRecordController::class, 'update'])->name('form.update');
 Route::get('/delete/{id}', [FormRecordController::class, 'destroy'])->name('form.delete');
+Route::view('/git', 'git')->name('form.git');
